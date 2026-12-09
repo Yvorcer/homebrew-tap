@@ -7,6 +7,13 @@ cask "glassboard" do
   desc "Clipboard history with a Liquid Glass design"
   homepage "https://github.com/Yvorcer/homebrew-tap"
 
+  # The repo's releases are shared with QuickSnip, so only look at Glassboard's tags.
+  livecheck do
+    url :url
+    regex(/^glassboard-v?(\d+(?:\.\d+)+)$/i)
+    strategy :github_releases
+  end
+
   depends_on macos: :tahoe
 
   app "Glassboard.app"
