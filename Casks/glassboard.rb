@@ -5,7 +5,7 @@ cask "glassboard" do
   url "https://github.com/Yvorcer/homebrew-tap/releases/download/glassboard-v#{version}/Glassboard-#{version}.zip"
   name "Glassboard"
   desc "Clipboard history with a Liquid Glass design"
-  homepage "https://github.com/Yvorcer/homebrew-tap"
+  homepage "https://yvorcer.github.io/glassboard/"
 
   # The repo's releases are shared with QuickSnip, so only look at Glassboard's tags.
   livecheck do
